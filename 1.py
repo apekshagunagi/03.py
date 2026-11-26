@@ -1,0 +1,11 @@
+print("hello,world")
+a=2
+b=4
+sum=(a+b)
+sub=(a-b)
+mul=(a*b)
+floordiv=(a//b)
+print(sum)
+print(sub)
+print(mul)
+print()
